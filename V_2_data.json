@@ -1,0 +1,2102 @@
+[
+    {
+        "student_course_uuid": "eeadc0ce-b500-4acb-b27f-cf8fd8f23182",
+        "student": "Lavona",
+        "course": "Разработка на Go",
+        "start_date": "06.04.2026",
+        "progress": 30
+    },
+    {
+        "student_course_uuid": "666cb6d1-ab01-40e4-ac72-5952648e6c00",
+        "student": "Teodoro",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "31.08.2026",
+        "progress": 12
+    },
+    {
+        "student_course_uuid": "fcb80a54-3dd8-47b5-9f3d-0277d1585759",
+        "student": "Alex",
+        "course": "Технический английский",
+        "start_date": "20.04.2026",
+        "progress": 97
+    },
+    {
+        "student_course_uuid": "920260cc-f9ab-46e6-b4b9-ae02bf0b31ec",
+        "student": "Theola",
+        "course": "Автоматизированное тестирование",
+        "start_date": "08.03.2026",
+        "progress": 25
+    },
+    {
+        "student_course_uuid": "a30681cf-0dbf-4f57-a595-13d67173cd96",
+        "student": "Luella",
+        "course": "Анализ данных и статистика",
+        "start_date": "18.09.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "022d07d8-9522-4d5a-a9a5-15bf7c32c4da",
+        "student": "Darcy",
+        "course": "Frontend разработка",
+        "start_date": "13.01.2026",
+        "progress": 30
+    },
+    {
+        "student_course_uuid": "15811166-5671-493b-9bcd-fb281e209294",
+        "student": "Jennette",
+        "course": "Автоматизированное тестирование",
+        "start_date": "05.11.2026",
+        "progress": 12
+    },
+    {
+        "student_course_uuid": "f5df66fd-8882-4268-b889-43c57bb2a6f3",
+        "student": "Noe",
+        "course": "Разработка на Go",
+        "start_date": "28.08.2026",
+        "progress": 60
+    },
+    {
+        "student_course_uuid": "dd5e39f2-ac5d-4c7d-8bf4-efcfc2acd159",
+        "student": "Rachell",
+        "course": "Проектирование баз данных",
+        "start_date": "14.10.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "ec0d9518-2641-48bf-a294-ba8a9221a877",
+        "student": "Gino",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "05.09.2026",
+        "progress": 59
+    },
+    {
+        "student_course_uuid": "241d25a4-e9af-4ef1-96c7-ed9593f23e0b",
+        "student": "Alton",
+        "course": "Технический английский",
+        "start_date": "03.02.2026",
+        "progress": 70
+    },
+    {
+        "student_course_uuid": "23b5d790-6fc8-489c-82da-2c4dfb40fe50",
+        "student": "Rosamond",
+        "course": "Разработка на Go",
+        "start_date": "03.01.2026",
+        "progress": 55
+    },
+    {
+        "student_course_uuid": "f0d1994e-b4db-4fe0-ab5a-eb94e47c28d5",
+        "student": "Raymon",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "17.08.2026",
+        "progress": 1
+    },
+    {
+        "student_course_uuid": "d72b66a3-6b92-40be-be04-49412c62a19f",
+        "student": "Spencer",
+        "course": "Разработка на Go",
+        "start_date": "06.04.2026",
+        "progress": 80
+    },
+    {
+        "student_course_uuid": "98587605-3591-42f5-84e4-a7aae1d6c20b",
+        "student": "Nicol",
+        "course": "Backend разработка",
+        "start_date": "27.10.2026",
+        "progress": 62
+    },
+    {
+        "student_course_uuid": "361eb9e6-4f12-4a24-8152-67fd71abd305",
+        "student": "Freda",
+        "course": "Бизнес аналитика",
+        "start_date": "07.11.2026",
+        "progress": 16
+    },
+    {
+        "student_course_uuid": "443da6ed-59c4-4710-98cb-9b20a898d772",
+        "student": "Lael",
+        "course": "Дизайн Figma",
+        "start_date": "17.06.2026",
+        "progress": 59
+    },
+    {
+        "student_course_uuid": "020f370f-b4e3-4f74-a85c-45c63d03e755",
+        "student": "Tracy",
+        "course": "Анализ данных и статистика",
+        "start_date": "06.04.2026",
+        "progress": 28
+    },
+    {
+        "student_course_uuid": "0c3f8e74-73fc-46ea-9f90-0d4986dab0a1",
+        "student": "Jean",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "21.09.2026",
+        "progress": 74
+    },
+    {
+        "student_course_uuid": "6bae9f84-d0de-4a6e-861d-4e6d4d2e019d",
+        "student": "Charlotte",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "15.06.2026",
+        "progress": 80
+    },
+    {
+        "student_course_uuid": "b0e3fb1b-4c53-43a5-b531-cc499498bc20",
+        "student": "Kelley",
+        "course": "Анализ данных и статистика",
+        "start_date": "26.04.2026",
+        "progress": 27
+    },
+    {
+        "student_course_uuid": "171eede8-2268-41b8-afc3-c8fe07b912b7",
+        "student": "Teodoro",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "19.01.2026",
+        "progress": 46
+    },
+    {
+        "student_course_uuid": "1801893a-8595-4c47-93b1-132ae7bc8c4d",
+        "student": "Dario",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "23.10.2026",
+        "progress": 99
+    },
+    {
+        "student_course_uuid": "b456f6d6-8cad-4ab9-946b-7777ea356188",
+        "student": "Kindra",
+        "course": "Дизайн Figma",
+        "start_date": "11.11.2026",
+        "progress": 90
+    },
+    {
+        "student_course_uuid": "ffd53090-3975-4ee6-b6e7-3a982ca71d8a",
+        "student": "Melisa",
+        "course": "Проектирование баз данных",
+        "start_date": "20.09.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "0a75d658-72ad-464b-bf92-85ecbb75e25c",
+        "student": "Guillermo",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "23.05.2026",
+        "progress": 49
+    },
+    {
+        "student_course_uuid": "5c1105f7-7e60-41b3-afb9-4fd5c5f640f6",
+        "student": "Karena",
+        "course": "Бизнес аналитика",
+        "start_date": "16.04.2026",
+        "progress": 9
+    },
+    {
+        "student_course_uuid": "9c71a223-607d-4e3f-a727-3c696ce84e3a",
+        "student": "Celena",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "22.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "dfa6bbe5-47c2-4623-a1ab-041ce4c4f1d6",
+        "student": "Chet",
+        "course": "Python. Начальный уровень",
+        "start_date": "25.08.2026",
+        "progress": 4
+    },
+    {
+        "student_course_uuid": "aca0ae10-c21a-4630-a9ec-6c1db68c08a7",
+        "student": "Miki",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "21.04.2026",
+        "progress": 91
+    },
+    {
+        "student_course_uuid": "73764fa2-f96f-4c01-90d9-33e391140c08",
+        "student": "Jodee",
+        "course": "Backend разработка",
+        "start_date": "17.04.2026",
+        "progress": 70
+    },
+    {
+        "student_course_uuid": "0d36b7aa-4e87-4a97-ada1-69e40c4e6623",
+        "student": "Heath",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "18.04.2026",
+        "progress": 80
+    },
+    {
+        "student_course_uuid": "54f92401-90bf-41fa-b239-edbf9d7b410e",
+        "student": "Lorenzo",
+        "course": "Автоматизированное тестирование",
+        "start_date": "14.03.2026",
+        "progress": 83
+    },
+    {
+        "student_course_uuid": "a027ef34-58f2-4bb5-a944-edc9e94cd151",
+        "student": "Trey",
+        "course": "Бизнес аналитика",
+        "start_date": "02.02.2026",
+        "progress": 51
+    },
+    {
+        "student_course_uuid": "a53b50f1-644a-4cc3-9972-b54c261b8fa7",
+        "student": "Shanda",
+        "course": "Проектирование баз данных",
+        "start_date": "02.03.2026",
+        "progress": 41
+    },
+    {
+        "student_course_uuid": "ce007ade-02d5-40e4-88f8-b26b41dc1e52",
+        "student": "Buster",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "01.09.2026",
+        "progress": 57
+    },
+    {
+        "student_course_uuid": "ea159792-d297-46ea-ba16-81c64d0531bb",
+        "student": "Gino",
+        "course": "Frontend разработка",
+        "start_date": "21.06.2026",
+        "progress": 48
+    },
+    {
+        "student_course_uuid": "63a4d90b-8926-4016-b905-1a9c8642acba",
+        "student": "Stella",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "17.01.2026",
+        "progress": 37
+    },
+    {
+        "student_course_uuid": "7516b11b-4a40-4f97-8556-465dc4a2dc42",
+        "student": "Delbert",
+        "course": "Python. Начальный уровень",
+        "start_date": "01.08.2026",
+        "progress": 20
+    },
+    {
+        "student_course_uuid": "70f32af8-b29e-4c61-a17d-7734bb882df6",
+        "student": "Augustine",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "23.05.2026",
+        "progress": 35
+    },
+    {
+        "student_course_uuid": "d6707ab0-1c9f-499d-a23d-0f98cc56ddae",
+        "student": "Margene",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "07.02.2026",
+        "progress": 31
+    },
+    {
+        "student_course_uuid": "cf659a1e-f80a-4032-b523-71ca678b171f",
+        "student": "Kaitlyn",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "22.05.2026",
+        "progress": 41
+    },
+    {
+        "student_course_uuid": "cbd55b39-a16d-4e35-a78b-98ad4253710a",
+        "student": "Brandon",
+        "course": "Анализ данных и статистика",
+        "start_date": "17.04.2026",
+        "progress": 30
+    },
+    {
+        "student_course_uuid": "93b9500c-38e4-4ea9-989d-90f4507e1b0d",
+        "student": "Miki",
+        "course": "Backend разработка",
+        "start_date": "25.03.2026",
+        "progress": 82
+    },
+    {
+        "student_course_uuid": "f9f959a1-e4c0-42ef-b745-1259b9f8a626",
+        "student": "Daniel",
+        "course": "Backend разработка",
+        "start_date": "17.09.2026",
+        "progress": 92
+    },
+    {
+        "student_course_uuid": "096beb4f-d9d6-48b2-b8ff-0571923a4fab",
+        "student": "Kevin",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "04.08.2026",
+        "progress": 40
+    },
+    {
+        "student_course_uuid": "43f93718-9618-49a8-aef5-a9410251b190",
+        "student": "Morton",
+        "course": "Автоматизированное тестирование",
+        "start_date": "19.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "e97ba11f-8078-48df-a022-9642d43986d5",
+        "student": "Garry",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "02.10.2026",
+        "progress": 52
+    },
+    {
+        "student_course_uuid": "288d6cc7-12e6-4683-864d-81e3840ac526",
+        "student": "Sonny",
+        "course": "Дизайн Figma",
+        "start_date": "29.01.2026",
+        "progress": 68
+    },
+    {
+        "student_course_uuid": "b79a627f-c3a3-4450-b5ef-d25e663f8688",
+        "student": "Shelli",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "25.06.2026",
+        "progress": 21
+    },
+    {
+        "student_course_uuid": "8db8b8fd-4548-4009-808b-f163d88b9f46",
+        "student": "Sammie",
+        "course": "Технический английский",
+        "start_date": "11.04.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "378fbb8b-20c3-43e4-8ec7-3f329ef92583",
+        "student": "Elanor",
+        "course": "Разработка на Go",
+        "start_date": "29.11.2026",
+        "progress": 31
+    },
+    {
+        "student_course_uuid": "6a66a920-d48d-4334-990a-7ea0ffe4f4f0",
+        "student": "Samual",
+        "course": "Автоматизированное тестирование",
+        "start_date": "21.11.2026",
+        "progress": 92
+    },
+    {
+        "student_course_uuid": "e3740e5b-305f-44b1-9b85-29d33a7d0e16",
+        "student": "Vicente",
+        "course": "Автоматизированное тестирование",
+        "start_date": "30.06.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "bd61c3b2-ee78-49a8-9fdb-1334433b4ae9",
+        "student": "Shemeka",
+        "course": "Дизайн Figma",
+        "start_date": "02.09.2026",
+        "progress": 15
+    },
+    {
+        "student_course_uuid": "e67964c7-d216-48b3-9a33-cd3e9f358597",
+        "student": "Gino",
+        "course": "Проектирование баз данных",
+        "start_date": "26.06.2026",
+        "progress": 13
+    },
+    {
+        "student_course_uuid": "c81ddb46-91bf-43f2-ab65-3e1a690b9b54",
+        "student": "Andreas",
+        "course": "Бизнес аналитика",
+        "start_date": "29.05.2026",
+        "progress": 89
+    },
+    {
+        "student_course_uuid": "1143723c-fe58-4420-9d76-fed4755b36ea",
+        "student": "Juliette",
+        "course": "Бизнес аналитика",
+        "start_date": "02.02.2026",
+        "progress": 73
+    },
+    {
+        "student_course_uuid": "d44aba63-6593-45bf-b365-cfa069aed7aa",
+        "student": "Johnathon",
+        "course": "Технический английский",
+        "start_date": "02.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "c7e1ae2f-b049-4d44-a777-6a6294267dba",
+        "student": "Luana",
+        "course": "Frontend разработка",
+        "start_date": "03.04.2026",
+        "progress": 74
+    },
+    {
+        "student_course_uuid": "b3697ab7-a51d-463e-92c6-7261c7274796",
+        "student": "Caroline",
+        "course": "Frontend разработка",
+        "start_date": "05.04.2026",
+        "progress": 24
+    },
+    {
+        "student_course_uuid": "a1ae4012-09d4-4a62-9373-705c3ca4b845",
+        "student": "Hai",
+        "course": "Frontend разработка",
+        "start_date": "14.01.2026",
+        "progress": 36
+    },
+    {
+        "student_course_uuid": "dc2bfb86-07e2-47df-a145-30a15aac69a0",
+        "student": "Juliette",
+        "course": "Frontend разработка",
+        "start_date": "24.02.2026",
+        "progress": 5
+    },
+    {
+        "student_course_uuid": "2b264afc-73e4-403f-8e7a-8c2e754b91a0",
+        "student": "Hyo",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "23.01.2026",
+        "progress": 69
+    },
+    {
+        "student_course_uuid": "86d00dc8-c911-4f47-9732-ded8f286d9f4",
+        "student": "Romeo",
+        "course": "Проектирование баз данных",
+        "start_date": "06.11.2026",
+        "progress": 85
+    },
+    {
+        "student_course_uuid": "14ba0836-385f-4b35-8ea7-92ef30f684a3",
+        "student": "Hosea",
+        "course": "Проектирование баз данных",
+        "start_date": "21.04.2026",
+        "progress": 16
+    },
+    {
+        "student_course_uuid": "281215c1-cfed-4294-856b-daa95a0a26f1",
+        "student": "Marguerite",
+        "course": "Разработка на Go",
+        "start_date": "11.04.2026",
+        "progress": 31
+    },
+    {
+        "student_course_uuid": "4a803dcf-1091-421f-846c-bf43fa5f151d",
+        "student": "Monty",
+        "course": "Backend разработка",
+        "start_date": "13.01.2026",
+        "progress": 17
+    },
+    {
+        "student_course_uuid": "cc80eb0f-9f8b-4f93-90f5-3404d2a95c38",
+        "student": "Jamey",
+        "course": "Python. Начальный уровень",
+        "start_date": "07.02.2026",
+        "progress": 1
+    },
+    {
+        "student_course_uuid": "7706fdd1-ac99-4547-9319-ea13db1af6ea",
+        "student": "Viola",
+        "course": "Frontend разработка",
+        "start_date": "15.09.2026",
+        "progress": 41
+    },
+    {
+        "student_course_uuid": "e849c6e7-5e03-4b4c-86d6-a28740242633",
+        "student": "Leeanne",
+        "course": "Дизайн Figma",
+        "start_date": "12.06.2026",
+        "progress": 49
+    },
+    {
+        "student_course_uuid": "634dcb52-fccc-4e7a-b6c9-572ffe08702d",
+        "student": "Yael",
+        "course": "Дизайн Figma",
+        "start_date": "27.04.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "6c2f7c95-20a1-41de-a465-d9afcb0c1367",
+        "student": "Deangelo",
+        "course": "Проектирование баз данных",
+        "start_date": "21.04.2026",
+        "progress": 92
+    },
+    {
+        "student_course_uuid": "256f83ad-bcf2-4442-9db5-40476b4faa75",
+        "student": "Catharine",
+        "course": "Backend разработка",
+        "start_date": "26.06.2026",
+        "progress": 94
+    },
+    {
+        "student_course_uuid": "26db705d-3f30-450e-8060-421425b291e9",
+        "student": "Serafina",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "20.07.2026",
+        "progress": 80
+    },
+    {
+        "student_course_uuid": "cea3131a-3790-4fa8-9a8e-aceaa086d05a",
+        "student": "Luella",
+        "course": "Backend разработка",
+        "start_date": "18.09.2026",
+        "progress": 16
+    },
+    {
+        "student_course_uuid": "9c8d4a8f-5e19-4305-9094-7f80c04de507",
+        "student": "Harley",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "02.01.2026",
+        "progress": 65
+    },
+    {
+        "student_course_uuid": "7b334f6d-7e79-4ccd-bc73-7963bbbc26d5",
+        "student": "Teodoro",
+        "course": "Frontend разработка",
+        "start_date": "19.07.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "07f94305-fb6f-422e-9b42-ac1fdda42abb",
+        "student": "Miki",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "24.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "2f3828fe-17df-4a36-acbc-efc20867705f",
+        "student": "Scot",
+        "course": "Технический английский",
+        "start_date": "27.04.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "ae1b3894-b365-46f8-81dd-66712ff1be24",
+        "student": "Jamal",
+        "course": "Python. Начальный уровень",
+        "start_date": "21.01.2026",
+        "progress": 97
+    },
+    {
+        "student_course_uuid": "ae982ae3-c1a2-405f-9594-f0a2b73cef5a",
+        "student": "Dennise",
+        "course": "Дизайн Figma",
+        "start_date": "16.09.2026",
+        "progress": 44
+    },
+    {
+        "student_course_uuid": "d4615e59-7b04-4455-8fa5-7edb06a0a678",
+        "student": "Miki",
+        "course": "Технический английский",
+        "start_date": "15.07.2026",
+        "progress": 16
+    },
+    {
+        "student_course_uuid": "196d38d6-2ff2-47fc-8e65-8e7dbc1b1e38",
+        "student": "Kevin",
+        "course": "Технический английский",
+        "start_date": "25.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "f2550cb9-8c72-42df-8f22-62c9560fc885",
+        "student": "Daniel",
+        "course": "Проектирование баз данных",
+        "start_date": "28.02.2026",
+        "progress": 44
+    },
+    {
+        "student_course_uuid": "172bcb8b-ab76-43a8-a27e-dbb5542e0b94",
+        "student": "Lael",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "19.09.2026",
+        "progress": 68
+    },
+    {
+        "student_course_uuid": "b632008d-e470-4f74-8a9c-c25756dd71fb",
+        "student": "Summer",
+        "course": "Проектирование баз данных",
+        "start_date": "16.01.2026",
+        "progress": 69
+    },
+    {
+        "student_course_uuid": "94646a1b-4005-4a96-bfa2-025f3449b72d",
+        "student": "Tracy",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "15.04.2026",
+        "progress": 25
+    },
+    {
+        "student_course_uuid": "00ec5a80-5455-4352-86ad-0b71658056a5",
+        "student": "Alline",
+        "course": "Backend разработка",
+        "start_date": "05.08.2026",
+        "progress": 5
+    },
+    {
+        "student_course_uuid": "96426fbe-07ce-4aa6-b0c0-7e52c68f57c3",
+        "student": "Alma",
+        "course": "Python. Начальный уровень",
+        "start_date": "06.06.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "c6540e4e-d647-4b79-939d-91c510a7e8af",
+        "student": "Shelby",
+        "course": "Backend разработка",
+        "start_date": "17.09.2026",
+        "progress": 58
+    },
+    {
+        "student_course_uuid": "f37c5a45-1a44-4afe-998d-ef78804b7adb",
+        "student": "Monroe",
+        "course": "Бизнес аналитика",
+        "start_date": "02.11.2026",
+        "progress": 82
+    },
+    {
+        "student_course_uuid": "8fee2982-ae28-4468-9227-2931342ab016",
+        "student": "Gino",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "08.03.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "6f5c5048-4ec5-4121-ab6e-d283ab6ffa1b",
+        "student": "Buster",
+        "course": "Проектирование баз данных",
+        "start_date": "11.05.2026",
+        "progress": 58
+    },
+    {
+        "student_course_uuid": "75bb8fe8-5c7d-43e8-9ba0-5aad4d92dfd3",
+        "student": "Raymon",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "05.04.2026",
+        "progress": 33
+    },
+    {
+        "student_course_uuid": "0b8bda24-ddae-46ba-8ba4-23ceb714850a",
+        "student": "Spencer",
+        "course": "Анализ данных и статистика",
+        "start_date": "21.07.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "a3e763f9-a4b6-47aa-a73b-a30be2b37793",
+        "student": "Vivian",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "05.03.2026",
+        "progress": 28
+    },
+    {
+        "student_course_uuid": "9de28b4c-275e-48fb-ba2d-935920550d2a",
+        "student": "Evan",
+        "course": "Дизайн Figma",
+        "start_date": "05.09.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "90a94514-d30f-4a35-81a4-33a6f28be3fd",
+        "student": "Garry",
+        "course": "Backend разработка",
+        "start_date": "30.05.2026",
+        "progress": 30
+    },
+    {
+        "student_course_uuid": "589c851c-3dba-4f24-87f5-e49b165d7339",
+        "student": "Brandon",
+        "course": "Разработка на Go",
+        "start_date": "11.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "19a6d1dd-6025-46e6-a403-4dab25943cbe",
+        "student": "Andreas",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "21.01.2026",
+        "progress": 21
+    },
+    {
+        "student_course_uuid": "fa38f055-cc72-4bb4-ba24-6d553fc1fdd9",
+        "student": "Teodoro",
+        "course": "Backend разработка",
+        "start_date": "03.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "74675859-7da0-4424-bedf-55c30fc3806f",
+        "student": "Sonny",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "25.07.2026",
+        "progress": 76
+    },
+    {
+        "student_course_uuid": "3826c7cf-2349-4b44-a941-f93ff44a92ef",
+        "student": "Keri",
+        "course": "Backend разработка",
+        "start_date": "11.01.2026",
+        "progress": 83
+    },
+    {
+        "student_course_uuid": "03997ba1-bdb1-404a-aafb-096418d475ab",
+        "student": "Gino",
+        "course": "Автоматизированное тестирование",
+        "start_date": "04.07.2026",
+        "progress": 18
+    },
+    {
+        "student_course_uuid": "efa7d8eb-04d1-47ea-9410-3cb9f161b28b",
+        "student": "Georgene",
+        "course": "Анализ данных и статистика",
+        "start_date": "17.07.2026",
+        "progress": 59
+    },
+    {
+        "student_course_uuid": "7d4c293f-8ef5-4065-983f-cce0ac15fd5c",
+        "student": "Denny",
+        "course": "Бизнес аналитика",
+        "start_date": "05.01.2026",
+        "progress": 71
+    },
+    {
+        "student_course_uuid": "a1013c4d-bf41-41e8-8c6f-5a7b61c4dc3c",
+        "student": "Sebastian",
+        "course": "Backend разработка",
+        "start_date": "18.01.2026",
+        "progress": 71
+    },
+    {
+        "student_course_uuid": "b22e2d62-3c08-4e2a-8e69-808c299bae9f",
+        "student": "Betsey",
+        "course": "Frontend разработка",
+        "start_date": "13.07.2026",
+        "progress": 58
+    },
+    {
+        "student_course_uuid": "1ca0c857-86d0-4ae1-969e-218cb76a3a33",
+        "student": "Larissa",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "30.03.2026",
+        "progress": 97
+    },
+    {
+        "student_course_uuid": "264d3d97-5de5-4868-803d-b41e32733306",
+        "student": "Crystal",
+        "course": "Frontend разработка",
+        "start_date": "26.01.2026",
+        "progress": 78
+    },
+    {
+        "student_course_uuid": "350450a5-6d8f-40cb-9b9d-6b87580075b2",
+        "student": "Basil",
+        "course": "Дизайн Figma",
+        "start_date": "25.05.2026",
+        "progress": 7
+    },
+    {
+        "student_course_uuid": "6cbc5411-9e15-4b93-9c9c-b370cbb84961",
+        "student": "Toby",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "22.09.2026",
+        "progress": 89
+    },
+    {
+        "student_course_uuid": "bcde0f5c-47b4-4006-a2e8-2b77059ccbbb",
+        "student": "Bruna",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "02.09.2026",
+        "progress": 52
+    },
+    {
+        "student_course_uuid": "aa0d05f6-58da-46c3-8099-c210dede28bf",
+        "student": "Terra",
+        "course": "Разработка на Go",
+        "start_date": "24.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "461e5652-542d-43f1-b695-ec0a6c2ffa5a",
+        "student": "Nohemi",
+        "course": "Frontend разработка",
+        "start_date": "13.07.2026",
+        "progress": 82
+    },
+    {
+        "student_course_uuid": "1d6a3936-792c-47e3-bb62-6ba9ebdad7ad",
+        "student": "Sybil",
+        "course": "Автоматизированное тестирование",
+        "start_date": "07.04.2026",
+        "progress": 98
+    },
+    {
+        "student_course_uuid": "0933a8db-13dd-45d0-949f-5381f5dacffe",
+        "student": "Chang",
+        "course": "Автоматизированное тестирование",
+        "start_date": "14.02.2026",
+        "progress": 6
+    },
+    {
+        "student_course_uuid": "3ac88d67-6a83-45a3-8f7b-da35ea1976eb",
+        "student": "Samual",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "07.08.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "00581705-69db-4e8c-a130-cc52b317b93a",
+        "student": "Edgar",
+        "course": "Автоматизированное тестирование",
+        "start_date": "12.03.2026",
+        "progress": 10
+    },
+    {
+        "student_course_uuid": "bc069ece-16a3-46f3-b189-5176d15fea72",
+        "student": "Sandra",
+        "course": "Анализ данных и статистика",
+        "start_date": "17.10.2026",
+        "progress": 74
+    },
+    {
+        "student_course_uuid": "6c065cf6-ad7b-4289-97d8-c60faf4f0009",
+        "student": "Jean",
+        "course": "Backend разработка",
+        "start_date": "02.06.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "5ebd7851-2632-494e-ac8e-fda0a7d0e91b",
+        "student": "Marisa",
+        "course": "Разработка на Go",
+        "start_date": "16.10.2026",
+        "progress": 60
+    },
+    {
+        "student_course_uuid": "25b7c2c9-7e7a-4415-9ea5-bcf12717801f",
+        "student": "Grover",
+        "course": "Backend разработка",
+        "start_date": "01.11.2026",
+        "progress": 14
+    },
+    {
+        "student_course_uuid": "1532d29e-baea-4ba6-bb81-16a900f0e9d1",
+        "student": "Luella",
+        "course": "Технический английский",
+        "start_date": "11.08.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "5675f520-a327-4c09-9948-f1d994ec452a",
+        "student": "Letitia",
+        "course": "Бизнес аналитика",
+        "start_date": "18.03.2026",
+        "progress": 5
+    },
+    {
+        "student_course_uuid": "3e7665f2-2ed3-4dff-9e3f-374183ee8b73",
+        "student": "Glen",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "09.10.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "8fb5d7cc-62bf-4ef6-a60d-a8863fa2ed26",
+        "student": "Carman",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "07.07.2026",
+        "progress": 5
+    },
+    {
+        "student_course_uuid": "406d0f46-f4a2-4110-862d-1a0b565641cb",
+        "student": "Odell",
+        "course": "Анализ данных и статистика",
+        "start_date": "10.04.2026",
+        "progress": 6
+    },
+    {
+        "student_course_uuid": "8ecb3abd-16d9-48ba-9d61-f618d974fc0e",
+        "student": "Ernest",
+        "course": "Python. Начальный уровень",
+        "start_date": "27.02.2026",
+        "progress": 63
+    },
+    {
+        "student_course_uuid": "6e9176da-1f7a-4547-b09c-f12f06c1c73c",
+        "student": "Grover",
+        "course": "Дизайн Figma",
+        "start_date": "10.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "90f0f2c9-f632-434d-8944-8a1c4de36c5f",
+        "student": "Kindra",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "16.05.2026",
+        "progress": 40
+    },
+    {
+        "student_course_uuid": "86b5f027-96aa-4a41-8035-490ee695e275",
+        "student": "Melisa",
+        "course": "Автоматизированное тестирование",
+        "start_date": "23.08.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "461eefe4-3852-4f8c-91b2-18dbc0993b7f",
+        "student": "Guillermo",
+        "course": "Проектирование баз данных",
+        "start_date": "26.03.2026",
+        "progress": 60
+    },
+    {
+        "student_course_uuid": "3bd25b71-08d6-40bc-9359-19589f8b8f95",
+        "student": "Carmel",
+        "course": "Бизнес аналитика",
+        "start_date": "20.02.2026",
+        "progress": 12
+    },
+    {
+        "student_course_uuid": "3a082825-0ef5-42d7-b676-0101a536d16e",
+        "student": "Roxann",
+        "course": "Бизнес аналитика",
+        "start_date": "18.04.2026",
+        "progress": 41
+    },
+    {
+        "student_course_uuid": "e30f9303-8e79-45df-9106-7b6b87f81308",
+        "student": "Jonathon",
+        "course": "Бизнес аналитика",
+        "start_date": "06.10.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "8ea1507b-66be-49a8-bbcf-d7b6239b8e2e",
+        "student": "Gino",
+        "course": "Анализ данных и статистика",
+        "start_date": "04.01.2026",
+        "progress": 98
+    },
+    {
+        "student_course_uuid": "eb8de0d2-5a02-4fbc-9b1f-a76a3bb14e6a",
+        "student": "Harley",
+        "course": "Frontend разработка",
+        "start_date": "26.03.2026",
+        "progress": 63
+    },
+    {
+        "student_course_uuid": "5c65f3c2-74ba-4e13-8268-8acffa460651",
+        "student": "Teodoro",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "25.06.2026",
+        "progress": 65
+    },
+    {
+        "student_course_uuid": "954530d0-d550-44ce-9529-cd4a628fa5b2",
+        "student": "Garry",
+        "course": "Анализ данных и статистика",
+        "start_date": "09.04.2026",
+        "progress": 86
+    },
+    {
+        "student_course_uuid": "6924e420-f68d-4e22-a59b-7e6875bff8d9",
+        "student": "Gino",
+        "course": "Backend разработка",
+        "start_date": "13.04.2026",
+        "progress": 80
+    },
+    {
+        "student_course_uuid": "44baad83-e48c-4195-a8dd-d879872e507d",
+        "student": "Toby",
+        "course": "Автоматизированное тестирование",
+        "start_date": "01.08.2026",
+        "progress": 31
+    },
+    {
+        "student_course_uuid": "78c81499-8b9f-446b-a0f1-2c29b3faee4c",
+        "student": "Bruna",
+        "course": "Технический английский",
+        "start_date": "12.02.2026",
+        "progress": 40
+    },
+    {
+        "student_course_uuid": "84314256-703c-4257-b770-04e02eb131ee",
+        "student": "Samuel",
+        "course": "Frontend разработка",
+        "start_date": "05.01.2026",
+        "progress": 89
+    },
+    {
+        "student_course_uuid": "a685b9f1-53da-45a8-8b3f-87d898c81ff9",
+        "student": "Gino",
+        "course": "Python. Начальный уровень",
+        "start_date": "25.07.2026",
+        "progress": 58
+    },
+    {
+        "student_course_uuid": "f73a2c39-f3a9-4982-82d0-b4f23f56d8dd",
+        "student": "Allie",
+        "course": "Backend разработка",
+        "start_date": "17.09.2026",
+        "progress": 96
+    },
+    {
+        "student_course_uuid": "2a110a36-0224-4684-a001-0be3746e0ced",
+        "student": "Garry",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "11.07.2026",
+        "progress": 18
+    },
+    {
+        "student_course_uuid": "0fb3a648-26e2-40e6-920a-212c47b5c3f4",
+        "student": "Miki",
+        "course": "Проектирование баз данных",
+        "start_date": "20.10.2026",
+        "progress": 5
+    },
+    {
+        "student_course_uuid": "3f1aa772-4c36-440f-9c87-e41ebb9fdd11",
+        "student": "Chance",
+        "course": "Автоматизированное тестирование",
+        "start_date": "04.03.2026",
+        "progress": 24
+    },
+    {
+        "student_course_uuid": "2f712d6b-c37a-4237-8750-14e2d4c52186",
+        "student": "Juliette",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "13.08.2026",
+        "progress": 79
+    },
+    {
+        "student_course_uuid": "e696b4c6-9695-4d41-ae35-197cdcc944fc",
+        "student": "Angila",
+        "course": "Бизнес аналитика",
+        "start_date": "03.10.2026",
+        "progress": 70
+    },
+    {
+        "student_course_uuid": "178fd54f-4f5f-456a-b1e5-42918fa06c45",
+        "student": "Kandi",
+        "course": "Python. Начальный уровень",
+        "start_date": "06.03.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "08a70382-a23f-4b8d-ade2-bc601b52a893",
+        "student": "Miki",
+        "course": "Python. Начальный уровень",
+        "start_date": "25.06.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "77f7f286-ae51-4d7d-9d97-91e00e7a5e4f",
+        "student": "Grover",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "10.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "c833f8a2-6918-40a0-bed7-a9e76c7fd76b",
+        "student": "Tracy",
+        "course": "Автоматизированное тестирование",
+        "start_date": "23.04.2026",
+        "progress": 40
+    },
+    {
+        "student_course_uuid": "f88e860e-c37c-4617-a555-1819e8b72cc0",
+        "student": "Carmel",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "10.03.2026",
+        "progress": 68
+    },
+    {
+        "student_course_uuid": "0cc54867-5c87-4860-8103-06dd0c37094d",
+        "student": "Larraine",
+        "course": "Дизайн Figma",
+        "start_date": "06.05.2026",
+        "progress": 10
+    },
+    {
+        "student_course_uuid": "be21a2da-f820-4e31-9bb6-d43c1ece96d0",
+        "student": "Gino",
+        "course": "Дизайн Figma",
+        "start_date": "27.04.2026",
+        "progress": 82
+    },
+    {
+        "student_course_uuid": "b11868d1-90ae-49ae-9d94-020089e4f7ed",
+        "student": "Melina",
+        "course": "Backend разработка",
+        "start_date": "18.03.2026",
+        "progress": 13
+    },
+    {
+        "student_course_uuid": "f1b24298-c874-49c0-9e47-8faf5eb0f8ca",
+        "student": "Tracy",
+        "course": "Проектирование баз данных",
+        "start_date": "14.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "109c918f-3f91-4b3d-8f0e-df14db16359b",
+        "student": "Berta",
+        "course": "Python. Начальный уровень",
+        "start_date": "07.07.2026",
+        "progress": 63
+    },
+    {
+        "student_course_uuid": "86cfd43a-0740-4557-9b79-28596f9ca821",
+        "student": "Luella",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "15.06.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "179c8f5e-5b78-4cc9-b72e-f64e27c0d608",
+        "student": "Evan",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "17.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "c78bbdf8-91c4-4b24-886e-ee2034ca1d36",
+        "student": "Gino",
+        "course": "Разработка на Go",
+        "start_date": "14.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "a7a45533-53fe-4b02-ac3e-15c7197d91bc",
+        "student": "Millicent",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "22.06.2026",
+        "progress": 12
+    },
+    {
+        "student_course_uuid": "0cfc465d-8767-4751-b8c0-8dddf3055dcf",
+        "student": "Tracy",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "03.08.2026",
+        "progress": 86
+    },
+    {
+        "student_course_uuid": "287a6c40-113e-4895-94e0-ab1b7711552a",
+        "student": "Gerald",
+        "course": "Разработка на Go",
+        "start_date": "22.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "181877e7-4512-40f5-b7a3-867ea56a5d14",
+        "student": "Ricky",
+        "course": "Технический английский",
+        "start_date": "26.01.2026",
+        "progress": 82
+    },
+    {
+        "student_course_uuid": "a856fe51-4c93-4969-9ec1-3741e8bc6451",
+        "student": "Alaine",
+        "course": "Бизнес аналитика",
+        "start_date": "03.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "56656195-330c-4b92-a5e9-cadcc44cd80f",
+        "student": "Mose",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "30.03.2026",
+        "progress": 44
+    },
+    {
+        "student_course_uuid": "4e89fd93-300d-4125-8407-8b6de85a8b78",
+        "student": "Lise",
+        "course": "Frontend разработка",
+        "start_date": "03.08.2026",
+        "progress": 99
+    },
+    {
+        "student_course_uuid": "f79f05ab-4ff2-4b1e-b8db-a87e0a348dbf",
+        "student": "Micheal",
+        "course": "Backend разработка",
+        "start_date": "11.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "047a2d7d-a3de-4983-a521-6921f5be3acd",
+        "student": "Edward",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "13.08.2026",
+        "progress": 2
+    },
+    {
+        "student_course_uuid": "8720dd85-e836-4d98-9bdc-a857713d86d8",
+        "student": "Hae",
+        "course": "Frontend разработка",
+        "start_date": "21.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "59c9eaf3-26ff-4c2b-962c-7b8676cf59c2",
+        "student": "Lily",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "24.04.2026",
+        "progress": 20
+    },
+    {
+        "student_course_uuid": "4d99ae41-7dd3-4222-b6bb-2a14baff558a",
+        "student": "Jina",
+        "course": "Автоматизированное тестирование",
+        "start_date": "20.01.2026",
+        "progress": 68
+    },
+    {
+        "student_course_uuid": "93a72dbf-708c-4b43-8b1b-62abd77ff828",
+        "student": "Berta",
+        "course": "Бизнес аналитика",
+        "start_date": "08.07.2026",
+        "progress": 99
+    },
+    {
+        "student_course_uuid": "560191dc-c952-4c84-9241-ae58cc64a7b5",
+        "student": "Eneida",
+        "course": "Python. Начальный уровень",
+        "start_date": "26.09.2026",
+        "progress": 56
+    },
+    {
+        "student_course_uuid": "49b75853-5fb6-48fe-829e-7252c758ab51",
+        "student": "Rosamond",
+        "course": "Frontend разработка",
+        "start_date": "29.03.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "27f64423-5966-49b3-9051-bbfc19be2b5f",
+        "student": "Raymon",
+        "course": "Backend разработка",
+        "start_date": "11.08.2026",
+        "progress": 23
+    },
+    {
+        "student_course_uuid": "4fcd1c20-6911-48d4-9327-88403a8203f0",
+        "student": "Spencer",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "15.07.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "e152fd60-6f31-4844-87ba-6732a74ec8bf",
+        "student": "Nicol",
+        "course": "Автоматизированное тестирование",
+        "start_date": "08.04.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "7edc31b5-bd85-43e1-89e3-041a6ffec47a",
+        "student": "Freda",
+        "course": "Python. Начальный уровень",
+        "start_date": "04.03.2026",
+        "progress": 20
+    },
+    {
+        "student_course_uuid": "3c2b6f80-9568-4f55-86bb-128a7595005c",
+        "student": "Samual",
+        "course": "Python. Начальный уровень",
+        "start_date": "03.03.2026",
+        "progress": 52
+    },
+    {
+        "student_course_uuid": "9e2b372e-20db-42a5-af93-6dff15af52d4",
+        "student": "Edgar",
+        "course": "Backend разработка",
+        "start_date": "13.01.2026",
+        "progress": 15
+    },
+    {
+        "student_course_uuid": "080bdc2a-175b-4273-b979-a833ba3c6542",
+        "student": "Weldon",
+        "course": "Python. Начальный уровень",
+        "start_date": "18.09.2026",
+        "progress": 33
+    },
+    {
+        "student_course_uuid": "7800ff41-abda-44df-b78d-b935cc91fba0",
+        "student": "Larraine",
+        "course": "Автоматизированное тестирование",
+        "start_date": "21.10.2026",
+        "progress": 4
+    },
+    {
+        "student_course_uuid": "8201d106-a5fc-4f64-8585-8bb92f2a72a4",
+        "student": "Jeffery",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "23.07.2026",
+        "progress": 71
+    },
+    {
+        "student_course_uuid": "dfd575d7-fed1-444e-bcf7-9e31c571fffe",
+        "student": "Robert",
+        "course": "Анализ данных и статистика",
+        "start_date": "29.09.2026",
+        "progress": 42
+    },
+    {
+        "student_course_uuid": "793e35f0-f208-445f-8887-bcc4e5d57814",
+        "student": "Karyn",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "02.08.2026",
+        "progress": 53
+    },
+    {
+        "student_course_uuid": "ca056ee1-54dd-4747-aa3b-f55d5751f9ee",
+        "student": "Weldon",
+        "course": "Дизайн Figma",
+        "start_date": "10.07.2026",
+        "progress": 91
+    },
+    {
+        "student_course_uuid": "c5b49db9-4703-4fcd-a9b1-d656c0b18d80",
+        "student": "Miki",
+        "course": "Бизнес аналитика",
+        "start_date": "25.08.2026",
+        "progress": 42
+    },
+    {
+        "student_course_uuid": "1b0de1b4-43f7-4789-8e98-fa5367c19a62",
+        "student": "Carmel",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "24.09.2026",
+        "progress": 32
+    },
+    {
+        "student_course_uuid": "940dfa9a-af94-4b38-ab2a-7e76f397eace",
+        "student": "Jonas",
+        "course": "Анализ данных и статистика",
+        "start_date": "20.07.2026",
+        "progress": 18
+    },
+    {
+        "student_course_uuid": "b803158d-d521-4668-8963-ae6ad55ae5e6",
+        "student": "Miki",
+        "course": "Frontend разработка",
+        "start_date": "21.03.2026",
+        "progress": 33
+    },
+    {
+        "student_course_uuid": "2e89cdba-34ee-4971-b25c-47ce628f7abd",
+        "student": "Terra",
+        "course": "Автоматизированное тестирование",
+        "start_date": "20.08.2026",
+        "progress": 2
+    },
+    {
+        "student_course_uuid": "8c7fcdb2-2e1e-42c4-8a80-0b261aa79e1e",
+        "student": "Nohemi",
+        "course": "Проектирование баз данных",
+        "start_date": "22.08.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "62fdaa85-0690-4edf-a6ce-9b35249dbbbb",
+        "student": "Darcy",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "08.09.2026",
+        "progress": 13
+    },
+    {
+        "student_course_uuid": "3b0379d7-4349-4e1d-b36a-801e1e177c42",
+        "student": "Gino",
+        "course": "Технический английский",
+        "start_date": "29.03.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "974b562f-37cc-4a46-82c2-7438dc148335",
+        "student": "Marisa",
+        "course": "Бизнес аналитика",
+        "start_date": "26.09.2026",
+        "progress": 24
+    },
+    {
+        "student_course_uuid": "123c55d2-8475-450e-a3e2-2c0339c47815",
+        "student": "Elroy",
+        "course": "Дизайн Figma",
+        "start_date": "06.07.2026",
+        "progress": 95
+    },
+    {
+        "student_course_uuid": "04c59ab3-f6dd-4fb4-bae6-07f81e0464b6",
+        "student": "Gino",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "19.11.2026",
+        "progress": 27
+    },
+    {
+        "student_course_uuid": "7e85d7cf-59c5-48c3-9256-85ceecc5b9df",
+        "student": "Sandra",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "09.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "36e1963b-9561-42fc-ac9d-ff6f7c6d1caf",
+        "student": "Jean",
+        "course": "Дизайн Figma",
+        "start_date": "23.04.2026",
+        "progress": 53
+    },
+    {
+        "student_course_uuid": "2ba2e04a-7ab0-446e-86ca-92e05d2c7661",
+        "student": "Gino",
+        "course": "Бизнес аналитика",
+        "start_date": "29.10.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "e798353d-229e-43f3-8e68-211097714b02",
+        "student": "Luella",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "15.11.2026",
+        "progress": 65
+    },
+    {
+        "student_course_uuid": "36e87822-b323-4ab7-a918-aa985007b4e6",
+        "student": "Basil",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "19.09.2026",
+        "progress": 21
+    },
+    {
+        "student_course_uuid": "d716958f-7ea1-4f48-8d09-d2148ee86e47",
+        "student": "Allie",
+        "course": "Технический английский",
+        "start_date": "04.07.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "e7060728-e291-4a7a-a797-eee73fea32e9",
+        "student": "Garry",
+        "course": "Python. Начальный уровень",
+        "start_date": "07.07.2026",
+        "progress": 69
+    },
+    {
+        "student_course_uuid": "fa69c9de-9bcd-4212-b3a6-faa55b1b9550",
+        "student": "Chance",
+        "course": "Python. Начальный уровень",
+        "start_date": "25.08.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "4406c08a-6b19-4030-bbc1-d8351687c94a",
+        "student": "Nicol",
+        "course": "Frontend разработка",
+        "start_date": "28.08.2026",
+        "progress": 6
+    },
+    {
+        "student_course_uuid": "2626afab-3db4-4390-8ee8-e0260eb4b0f0",
+        "student": "Blair",
+        "course": "Автоматизированное тестирование",
+        "start_date": "28.09.2026",
+        "progress": 48
+    },
+    {
+        "student_course_uuid": "e5dbca85-7307-4c0c-a0b0-ff3cd00182ab",
+        "student": "Shoshana",
+        "course": "Frontend разработка",
+        "start_date": "19.04.2026",
+        "progress": 86
+    },
+    {
+        "student_course_uuid": "a2a652a8-f6ba-4e6a-ae8c-5cf3e109e76f",
+        "student": "Dwayne",
+        "course": "Проектирование баз данных",
+        "start_date": "19.04.2026",
+        "progress": 70
+    },
+    {
+        "student_course_uuid": "02005575-6a91-41b8-b446-7e99c6c203ad",
+        "student": "Florence",
+        "course": "Проектирование баз данных",
+        "start_date": "21.03.2026",
+        "progress": 47
+    },
+    {
+        "student_course_uuid": "ec3233de-1dd7-42e1-ad7a-6fe9b0514182",
+        "student": "Tracy",
+        "course": "Дизайн Figma",
+        "start_date": "02.01.2026",
+        "progress": 10
+    },
+    {
+        "student_course_uuid": "ba0864b3-ceef-4813-a85d-86bd6c93196a",
+        "student": "Melina",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "16.09.2026",
+        "progress": 59
+    },
+    {
+        "student_course_uuid": "32377252-5d25-4beb-9bd2-0bff7c20cba6",
+        "student": "Andreas",
+        "course": "Технический английский",
+        "start_date": "16.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "ec36e031-af2a-49db-b9f2-7f574e130bc7",
+        "student": "Louetta",
+        "course": "Разработка на Go",
+        "start_date": "17.05.2026",
+        "progress": 25
+    },
+    {
+        "student_course_uuid": "e68ab059-852a-4cd5-9b33-4c591676e470",
+        "student": "Berta",
+        "course": "Frontend разработка",
+        "start_date": "18.09.2026",
+        "progress": 86
+    },
+    {
+        "student_course_uuid": "649edf29-3a65-40d1-ac4a-c4da1573897b",
+        "student": "Esta",
+        "course": "Backend разработка",
+        "start_date": "16.08.2026",
+        "progress": 58
+    },
+    {
+        "student_course_uuid": "907d0daf-fe08-424c-baa8-7adcc524eaab",
+        "student": "Tracy",
+        "course": "Backend разработка",
+        "start_date": "04.10.2026",
+        "progress": 2
+    },
+    {
+        "student_course_uuid": "b3fde2e4-e849-47c5-b720-5c90138455a6",
+        "student": "Micheal",
+        "course": "Бизнес аналитика",
+        "start_date": "17.11.2026",
+        "progress": 10
+    },
+    {
+        "student_course_uuid": "a7848998-3e12-416e-9e2f-cc31852e876a",
+        "student": "Berta",
+        "course": "Дизайн Figma",
+        "start_date": "13.07.2026",
+        "progress": 64
+    },
+    {
+        "student_course_uuid": "3d6578db-f181-4a8d-9c39-66133ca01abc",
+        "student": "Tracy",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "21.10.2026",
+        "progress": 2
+    },
+    {
+        "student_course_uuid": "bb1aa7b5-c5ce-4009-9d6a-ce5948db20da",
+        "student": "Clay",
+        "course": "Анализ данных и статистика",
+        "start_date": "21.04.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "278e2a5a-2571-42dd-9e85-34cd8442ce10",
+        "student": "Tracy",
+        "course": "Разработка на Go",
+        "start_date": "17.10.2026",
+        "progress": 3
+    },
+    {
+        "student_course_uuid": "b1be30d0-dd28-4478-99b3-c8e3b88d9756",
+        "student": "Buster",
+        "course": "Бизнес аналитика",
+        "start_date": "15.08.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "be11a849-9db6-4c6b-b3cf-ae97f0bb906c",
+        "student": "Buster",
+        "course": "Дизайн Figma",
+        "start_date": "15.09.2026",
+        "progress": 79
+    },
+    {
+        "student_course_uuid": "9f435032-1d47-436d-b93a-8972cd26d3c9",
+        "student": "Clay",
+        "course": "Python. Начальный уровень",
+        "start_date": "27.03.2026",
+        "progress": 80
+    },
+    {
+        "student_course_uuid": "1f239b50-19b3-48fa-9caf-3b7463987adc",
+        "student": "Darcy",
+        "course": "Python. Начальный уровень",
+        "start_date": "23.07.2026",
+        "progress": 66
+    },
+    {
+        "student_course_uuid": "cfbfa1c8-f02b-49d2-80de-cd7439ce15ed",
+        "student": "Esta",
+        "course": "Разработка на Go",
+        "start_date": "28.05.2026",
+        "progress": 89
+    },
+    {
+        "student_course_uuid": "840b43a8-3b8c-458d-a25d-52c601864ba0",
+        "student": "Nicol",
+        "course": "Дизайн Figma",
+        "start_date": "16.11.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "0270b093-9908-4ab9-ad75-75ebe3fc1691",
+        "student": "Morton",
+        "course": "Технический английский",
+        "start_date": "21.10.2026",
+        "progress": 26
+    },
+    {
+        "student_course_uuid": "6051268e-27d4-4952-9993-5bf80b2fca82",
+        "student": "Lael",
+        "course": "Технический английский",
+        "start_date": "29.06.2026",
+        "progress": 61
+    },
+    {
+        "student_course_uuid": "a89b9ecc-b19d-4b0e-a474-b058c7d59a65",
+        "student": "Buster",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "11.03.2026",
+        "progress": 71
+    },
+    {
+        "student_course_uuid": "dddfb3d9-7ff3-4842-9a1b-9dc5a8e09f58",
+        "student": "Nicol",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "02.03.2026",
+        "progress": 84
+    },
+    {
+        "student_course_uuid": "110fb384-d455-4f4d-805a-7ca4b52ebf92",
+        "student": "Brice",
+        "course": "Технический английский",
+        "start_date": "25.06.2026",
+        "progress": 1
+    },
+    {
+        "student_course_uuid": "45e456b7-eb3e-4011-b86b-1fb4742de16a",
+        "student": "Juliette",
+        "course": "Технический английский",
+        "start_date": "04.11.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "fb3356e4-ca8a-4e8f-9677-11537d9a5334",
+        "student": "Sonny",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "19.09.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "82a1a1af-1d93-4def-bb3a-a50533f58177",
+        "student": "Theola",
+        "course": "Бизнес аналитика",
+        "start_date": "05.08.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "331efd05-ab7c-44c1-bdcf-a7b1a09d8ad8",
+        "student": "Carmel",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "21.06.2026",
+        "progress": 12
+    },
+    {
+        "student_course_uuid": "a57f24c4-da82-42f3-a0cb-6ccd9460712e",
+        "student": "Nicol",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "30.10.2026",
+        "progress": 34
+    },
+    {
+        "student_course_uuid": "3b31cc6e-7735-414a-84e4-70754f3f8eee",
+        "student": "Daniel",
+        "course": "Frontend разработка",
+        "start_date": "23.02.2026",
+        "progress": 58
+    },
+    {
+        "student_course_uuid": "87aef25e-1e34-4fcc-9a3e-3657326178cc",
+        "student": "Brandon",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "26.06.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "82a0fb5c-ec6f-4c06-a8c1-45c3db2aae67",
+        "student": "Luella",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "03.05.2026",
+        "progress": 29
+    },
+    {
+        "student_course_uuid": "77416ad0-af0b-4cec-af24-1e967e3e0d64",
+        "student": "Darcy",
+        "course": "Анализ данных и статистика",
+        "start_date": "11.02.2026",
+        "progress": 78
+    },
+    {
+        "student_course_uuid": "3cacfaef-92e5-4f3c-811f-24879af42393",
+        "student": "Quentin",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "05.07.2026",
+        "progress": 54
+    },
+    {
+        "student_course_uuid": "df1b89fc-d68f-4c2e-a545-d7077a4373cc",
+        "student": "Miriam",
+        "course": "Backend разработка",
+        "start_date": "30.04.2026",
+        "progress": 17
+    },
+    {
+        "student_course_uuid": "d67bbd83-db77-4be4-888e-32f0327e6311",
+        "student": "Stuart",
+        "course": "Разработка на Go",
+        "start_date": "21.01.2026",
+        "progress": 70
+    },
+    {
+        "student_course_uuid": "e5230d24-8d33-47e9-8e61-f1e00a367528",
+        "student": "Jacquelyne",
+        "course": "Backend разработка",
+        "start_date": "13.07.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "ba1b133b-bb20-492c-b5f4-cca739d5eebc",
+        "student": "Alison",
+        "course": "Разработка на Go",
+        "start_date": "26.04.2026",
+        "progress": 36
+    },
+    {
+        "student_course_uuid": "13b3367a-ed00-4fda-a4c8-2655549da765",
+        "student": "Isaiah",
+        "course": "Бизнес аналитика",
+        "start_date": "14.06.2026",
+        "progress": 78
+    },
+    {
+        "student_course_uuid": "dacd5ab9-ae8c-4d5f-a083-4c4f38959a55",
+        "student": "Randee",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "24.08.2026",
+        "progress": 37
+    },
+    {
+        "student_course_uuid": "fd02fb5a-f792-4b67-9116-c4ad8a54c4cd",
+        "student": "Alton",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "05.09.2026",
+        "progress": 43
+    },
+    {
+        "student_course_uuid": "b89ef7d5-1c5c-4504-83a4-0e9b54c9f9e7",
+        "student": "Marquis",
+        "course": "Анализ данных и статистика",
+        "start_date": "15.02.2026",
+        "progress": 43
+    },
+    {
+        "student_course_uuid": "2531e59e-c1d5-4b06-b94f-47557031eb99",
+        "student": "Karyn",
+        "course": "Бизнес аналитика",
+        "start_date": "01.01.2026",
+        "progress": 91
+    },
+    {
+        "student_course_uuid": "04d3df6f-c344-423c-a049-a534919b0ff2",
+        "student": "Micheal",
+        "course": "Python. Начальный уровень",
+        "start_date": "20.01.2026",
+        "progress": 3
+    },
+    {
+        "student_course_uuid": "0fcc71d4-1c00-4725-8186-2a4ced7d34b6",
+        "student": "Clay",
+        "course": "Дизайн Figma",
+        "start_date": "24.04.2026",
+        "progress": 41
+    },
+    {
+        "student_course_uuid": "4f394ede-bc1d-4917-958e-a034e7aa3927",
+        "student": "Myrtis",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "23.08.2026",
+        "progress": 54
+    },
+    {
+        "student_course_uuid": "cb1f5972-f77c-46d9-bdd3-a3c09bdf8a4a",
+        "student": "Brooks",
+        "course": "Frontend разработка",
+        "start_date": "21.06.2026",
+        "progress": 67
+    },
+    {
+        "student_course_uuid": "f38029f4-cae7-457e-bac8-6b5a55aadb99",
+        "student": "Samuel",
+        "course": "Backend разработка",
+        "start_date": "03.05.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "1f465c82-230e-457c-ba79-22ae9ed4056b",
+        "student": "Judson",
+        "course": "Бизнес аналитика",
+        "start_date": "21.03.2026",
+        "progress": 95
+    },
+    {
+        "student_course_uuid": "f0d5d5de-ba30-4b8b-add6-4832bedfc842",
+        "student": "Jonas",
+        "course": "Backend разработка",
+        "start_date": "20.04.2026",
+        "progress": 42
+    },
+    {
+        "student_course_uuid": "b02a241a-2a31-4de5-9456-77009b5c72ad",
+        "student": "Luella",
+        "course": "Frontend разработка",
+        "start_date": "08.09.2026",
+        "progress": 24
+    },
+    {
+        "student_course_uuid": "bb5b36cf-7b51-4000-895b-47ff408102cd",
+        "student": "Thomas",
+        "course": "Анализ данных и статистика",
+        "start_date": "03.04.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "7fdfd474-c0a4-4ce6-a617-50661ab4f45f",
+        "student": "Gaston",
+        "course": "Python. Начальный уровень",
+        "start_date": "23.09.2026",
+        "progress": 39
+    },
+    {
+        "student_course_uuid": "f7cfcd88-2949-4262-85b8-1eeeeb5d423e",
+        "student": "Nannie",
+        "course": "Frontend разработка",
+        "start_date": "18.04.2026",
+        "progress": 85
+    },
+    {
+        "student_course_uuid": "1310485f-6333-4151-938a-04d764a41064",
+        "student": "Luella",
+        "course": "Автоматизированное тестирование",
+        "start_date": "20.08.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "1e9e381b-447d-45f1-b937-dc5f63ccdaab",
+        "student": "Helga",
+        "course": "Python. Начальный уровень",
+        "start_date": "22.07.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "ba0b3f14-91ae-4188-9e2a-d6b1d3fc6ea0",
+        "student": "Hilario",
+        "course": "Бизнес аналитика",
+        "start_date": "24.03.2026",
+        "progress": 59
+    },
+    {
+        "student_course_uuid": "5c9bdafd-41db-4b3f-935a-3db565dcc4ca",
+        "student": "Hilario",
+        "course": "Frontend разработка",
+        "start_date": "30.07.2026",
+        "progress": 88
+    },
+    {
+        "student_course_uuid": "d913c05a-0f77-4e4a-a2f0-e141a3174b21",
+        "student": "Terra",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "07.09.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "5570ffe9-8e90-478c-8509-c3c479e8358e",
+        "student": "Nohemi",
+        "course": "Python. Начальный уровень",
+        "start_date": "10.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "2642d884-cc42-4ed8-9b90-5b9b58538058",
+        "student": "Nicol",
+        "course": "Проектирование баз данных",
+        "start_date": "25.09.2026",
+        "progress": 45
+    },
+    {
+        "student_course_uuid": "b5e73749-94b3-4f74-8d53-caf049497ac4",
+        "student": "Esta",
+        "course": "Автоматизированное тестирование",
+        "start_date": "28.01.2026",
+        "progress": 90
+    },
+    {
+        "student_course_uuid": "eb3c4e43-e58a-4080-811f-1dc3b9ba6d6a",
+        "student": "Brice",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "09.08.2026",
+        "progress": 77
+    },
+    {
+        "student_course_uuid": "05e491ae-e1bc-4461-8161-60fc30db5825",
+        "student": "Gino",
+        "course": "нет вариантов",
+        "start_date": "28.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "5294b930-c036-4c89-b4e4-99eb8239f26a",
+        "student": "Melina",
+        "course": "Frontend разработка",
+        "start_date": "21.09.2026",
+        "progress": 63
+    },
+    {
+        "student_course_uuid": "41f2fa82-a230-4b7f-a175-0125a86111ca",
+        "student": "Andreas",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "03.08.2026",
+        "progress": 22
+    },
+    {
+        "student_course_uuid": "69c476ad-dc44-4210-9f7d-ffc3486bc826",
+        "student": "Nicol",
+        "course": "Технический английский",
+        "start_date": "20.05.2026",
+        "progress": 19
+    },
+    {
+        "student_course_uuid": "1993302a-78ee-4c32-9c27-037e9d83a1f1",
+        "student": "Jonas",
+        "course": "Python. Начальный уровень",
+        "start_date": "20.11.2026",
+        "progress": 18
+    },
+    {
+        "student_course_uuid": "800396bc-51a6-411d-b8f0-d14d665a096f",
+        "student": "Sonny",
+        "course": "Frontend разработка",
+        "start_date": "13.11.2026",
+        "progress": 47
+    },
+    {
+        "student_course_uuid": "f059b23f-745b-4c8c-83e3-a568493c0189",
+        "student": "Sonny",
+        "course": "Анализ данных и статистика",
+        "start_date": "15.06.2026",
+        "progress": 83
+    },
+    {
+        "student_course_uuid": "98fbc74d-8ec9-43a7-a28f-0e270b2bc6a3",
+        "student": "Dawne",
+        "course": "Автоматизированное тестирование",
+        "start_date": "07.08.2026",
+        "progress": 85
+    },
+    {
+        "student_course_uuid": "ed39dc9f-6721-41ee-b50a-7d5f69d6dacf",
+        "student": "Nicol",
+        "course": "Python. Начальный уровень",
+        "start_date": "17.07.2026",
+        "progress": 13
+    },
+    {
+        "student_course_uuid": "30366c43-de7f-48b8-b6a0-428521b73259",
+        "student": "Toby",
+        "course": "Проектирование высоконагруженных систем",
+        "start_date": "23.07.2026",
+        "progress": 7
+    },
+    {
+        "student_course_uuid": "13c78b5e-b1a3-4404-bb1b-936754279cea",
+        "student": "Bruna",
+        "course": "Дизайн Figma",
+        "start_date": "29.04.2026",
+        "progress": 90
+    },
+    {
+        "student_course_uuid": "a673ed69-6968-4166-a259-16d996314c8e",
+        "student": "Nicol",
+        "course": "Бизнес аналитика",
+        "start_date": "26.09.2026",
+        "progress": 43
+    },
+    {
+        "student_course_uuid": "801573bf-57a4-4db8-8525-2d3e1742e55e",
+        "student": "Yael",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "23.03.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "ebd652d2-7d40-4513-a144-37fb094f7862",
+        "student": "Esta",
+        "course": "Анализ данных и статистика",
+        "start_date": "20.08.2026",
+        "progress": 47
+    },
+    {
+        "student_course_uuid": "cc1aa2bd-8fa5-4c81-88fe-cffbbaf814bb",
+        "student": "Micheal",
+        "course": "Разработка на Go",
+        "start_date": "06.01.2026",
+        "progress": 21
+    },
+    {
+        "student_course_uuid": "69675e0c-92c1-4fbe-b1b9-ea3325f65ff5",
+        "student": "Clay",
+        "course": "Бизнес аналитика",
+        "start_date": "06.07.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "6e0f8246-cadd-481a-89e6-3d3fc642c01f",
+        "student": "Esta",
+        "course": "Python. Продвинутый  уровень",
+        "start_date": "23.11.2026",
+        "progress": 86
+    },
+    {
+        "student_course_uuid": "57fb7326-52fd-47ed-a708-d5aa901ab2a3",
+        "student": "Helga",
+        "course": "Автоматизированное тестирование",
+        "start_date": "15.01.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "78a6f2ea-324f-4593-8746-ab117578ec37",
+        "student": "Tracy",
+        "course": "Frontend разработка",
+        "start_date": "01.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "f80ba19b-4b81-4587-a906-e20d312d2d6a",
+        "student": "Karyn",
+        "course": "Проектирование баз данных",
+        "start_date": "20.01.2026",
+        "progress": 96
+    },
+    {
+        "student_course_uuid": "ac4891e4-1fb0-4989-bc70-174c50d9bd40",
+        "student": "Esta",
+        "course": "PostgresQL. Углубленный курс",
+        "start_date": "14.02.2026",
+        "progress": 100
+    },
+    {
+        "student_course_uuid": "8d32eea5-d06d-4779-bf70-c57d4da35b66",
+        "student": "Millicent",
+        "course": "Анализ данных и статистика",
+        "start_date": "25.02.2026",
+        "progress": 56
+    }
+]
